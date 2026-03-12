@@ -14,3 +14,4 @@ Central reference for all tools, commands, and concepts used across lab projects
 
 ## Pages
 - [Lab 0 — Commands Reference](Lab-0-Commands)
+- [Lab 1 - Commands Reference](Lab-1-Commands)
