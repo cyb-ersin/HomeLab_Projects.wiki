@@ -13,5 +13,5 @@ Central reference for all tools, commands, and concepts used across lab projects
 | [Wireshark Filters](Wireshark-Filters) | Quick reference for Wireshark display filters |
 
 ## Pages
-- [Lab 0 — Commands Reference](Lab-0-Commands)
-- [Lab 1 - Commands Reference](Lab-1-Commands)
+- [Lab 0 - Commands Reference](Lab-0-Commands) 💻
+- [Lab 1 - Commands Reference](Lab-1-Commands) 💻
