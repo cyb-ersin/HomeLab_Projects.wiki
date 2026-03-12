@@ -54,7 +54,7 @@ Used in: `sudo nmap -sn 192.168.178.0/24` — "scan all hosts in this /24 networ
 ## MAC Addresses
 
 ### Structure
-A MAC address is 48 bits, written as 6 hex pairs: `38:10:D5:D8:33:B7`
+A MAC address is 48 bits, written as 6 hex pairs: `38:10:D5:xx:xx:xx`
 
 | Part | Bytes | Example | Meaning |
 |:-----|:------|:--------|:--------|
@@ -81,7 +81,7 @@ ARP resolves IP addresses to MAC addresses on a local network.
 | Message | Type | Example |
 |:--------|:-----|:--------|
 | ARP Request | Broadcast | "Who has 192.168.178.111? Tell 192.168.178.1" |
-| ARP Reply | Unicast | "192.168.178.111 is at 7a:7d:0f:d3:1b:78" |
+| ARP Reply | Unicast | "192.168.178.111 is at 7a:7d:0f:xx:xx:xx" |
 
 **Why it's needed:** IP addresses work at Layer 3, but actual frame delivery 
 happens at Layer 2 using MAC addresses. Before sending data, a device must 
@@ -91,7 +91,7 @@ know the destination's MAC address.
 A Wi-Fi repeater forwards frames using its own MAC address. 
 All devices behind a repeater appear to have the same MAC in ARP tables.
 
-**Observed in:** Lab 0 — all devices behind TP-Link RE190 shared MAC `9A:03:8E:02:C8:DC`
+**Observed in:** Lab 0 — all devices behind TP-Link RE190 shared MAC `9A:03:8E:xx:xx:xx`
 
 ### Suspicious ARP Patterns
 Repeated unanswered ARP requests for non-existent hosts can indicate:
